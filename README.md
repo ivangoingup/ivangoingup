@@ -15,7 +15,7 @@ I’m an **ML engineer** with a technical background, currently finishing my deg
 ## Selected projects
 
 **[Wellbore Position Prediction](https://github.com/ivangoingup/wellbore-prediction)**  
-I use gamma-ray logs to estimate where a horizontal well sits within a rock formation. CatBoost blends predictions from a ConvNeXt U-Net and a particle filter.
+I used gamma-ray logs to estimate where a horizontal well sits within a rock formation. CatBoost blends predictions from a ConvNeXt U-Net and a particle filter.
 
 **[Social Feed Recommender](https://github.com/ivangoingup/social-feed-recommender)**  
 I built a FastAPI service that ranks posts by how likely a user is to like them. It serves popular posts to new users and supports A/B testing.
