@@ -2,7 +2,13 @@
 
 <h1 align="center">Hi, I'm Ivan Osipov 👋</h1>
 
-I have an engineering background and I’m finishing my degree at **Saint Petersburg Mining University**. I use machine learning to interpret well logs and build personalized recommendation systems.
+I’m an **ML engineer** with a technical background, currently finishing my degree at **Saint Petersburg Mining University**.
+
+- Built **LLM agents** with Qwen and smolagents to automate data processing and validation.
+- Developed **Python pipelines** that standardize messy spreadsheets and trace each value back to its source.
+- Trained **neural networks and gradient boosting models** with PyTorch and CatBoost, and evaluated them on held-out data.
+- Built **FastAPI services** to serve model predictions and run A/B tests.
+- Packaged applications with **Docker** and automated testing with **GitHub Actions**.
 
 🥋 Outside of coding, I’m into sports, especially judo.
 
